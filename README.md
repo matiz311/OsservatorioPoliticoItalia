@@ -107,3 +107,5 @@ Se Pages non è ancora abilitato, aprire **Settings → Pages → Build and depl
 ## Prima legislatura importata
 
 Inserita una prima selezione verificata di **15 atti normativi**, **tre governi della I legislatura** (più il IV come antecedente in carica all'avvio), partiti, dati istituzionali ed elettorali e sei contesti storici. La selezione non è l'elenco completo delle norme del periodo. Vedi [dossier 1948–1953](docs/LEGISLATURA_I_1948_1953.md).
+
+Agenti AI: prima di iniziare leggete [AGENTS.md](AGENTS.md) e [docs/RISORSE_ESTERNE.md](docs/RISORSE_ESTERNE.md).
